@@ -1,12 +1,12 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net8.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
     <PackageId>NHibernate.Core</PackageId>
-    <Version>1.0.4</Version>
+    <Version>1.0.5</Version>
     <Authors>NHibernate Team</Authors>
     <Company>Electrons Baseball</Company>
     <Description>NHibernate.Core is a .NET library that provides a simple way for developers to perform the most difficult part of working with NHibernate, configuring the ISessionFactory instance.  It also provides projection classes for the most common data manipulations.</Description>
